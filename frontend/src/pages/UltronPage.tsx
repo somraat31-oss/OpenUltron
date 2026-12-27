@@ -2702,9 +2702,9 @@ export function UltronPage() {
             <button className="jv-reset" onClick={() => update(DEFAULTS)}>
               Reset to defaults
             </button>
-            <button className="jv-reset" onClick={() => (setShowSettings(false), setSupport(true))}>
-              Support Ultron ♥
-            </button>
+            
+            
+            
           </aside>
         </div>
       )}
